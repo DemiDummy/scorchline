@@ -130,6 +130,16 @@
       "loop": false,
       "duration": 0.3,
       "events": []
+    },
+    {
+      "name": "mantle",
+      "loop": false,
+      "duration": 0.7167,
+      "events": [
+        { "t": 0.1, "name": "plant" },
+        { "t": 0.3, "name": "push_off" },
+        { "t": 0.555, "name": "grab" }
+      ]
     }
   ],
   "sockets": [
@@ -138,7 +148,7 @@
     "socket_mag"
   ],
   "fps": 60,
-  "triangles": 121317,
+  "triangles": 124351,
   "materials": {
     "animated": [
       "coil_glow",
@@ -152,5 +162,5 @@
       "sight_glass"
     ]
   },
-  "notes": "View-model in camera space (camera at origin looking -Z, ~58 deg vertical FOV); one armature 'harrier_rig' with the gauntlet arms (art/_shared/fp_arms.py v3) + gun. Every clip starts and ends on the idle base pose (idle frame 0). Hold: right index INDEXED along the frame at idle (on the trigger only in fire), support hand on the handguard. fire: 0.30 s; the kick (~2.8 cm rearward + ~1.8 deg climb in the first two frames, vents snap open) is back within ~1 mm by 83 ms; the trigger finger stays on the trigger until 0.18 s and returns to the frame by 0.30 s: restart it on every shot at 12 shots/s (fade ~0.01 s) so the finger never leaves the trigger mid-burst; its 'glow' curve multiplies coil_glow (2.6x peak). ads_fire: 0.30 s aimed shot, a STRAIGHT-BACK kick (~1.2 cm, 0.35 deg, no roll/yaw) back on the base pose by 0.12 s; play it instead of fire while aimed. Holo sight (loop 4): open window (inner ~40 x 36 mm) with a thin frame, the emitter is a low wedge entirely below the window, no rear housing, no rail teeth behind the sight; the reticle quad 'sight_reticle' (material reticle_glow) sits at the window centre, so the ADS raise/shrink workaround is no longer needed. equip: both hands on the gun from ~0.05 s (start it 0.05 s in). idle and sprint loop seamlessly (sprint = one stride, 0.733 s = 44 frames; scale timeScale with run speed). reload events: mag_out (spent cell released and flying off-screen on bone 'cell_spent'), mag_in (heel slap seats the fresh cell), rack (charging handle back). Bones 'cell' and 'cell_spent' are hidden by scale (0.001) when not in use; every clip keys their scale. Emissive materials to drive: coil_glow (shroud coils, muzzle emitter and the heat-sink fins behind the rear-left louvres: heat), cell_glow (charge window: ammo), dash_glow on meshes 'dash_glow_0' (nearer the wrist) and 'dash_glow_1' on the back of the left hand (clone the material per mesh; one segment per dash charge). reticle_glow and sight_glass are alpha-blended. Sockets: socket_muzzle (+Y bone axis out of the muzzle), socket_eject (cell port, axis out of the port), socket_mag (on the cell). Rigid part bones the game may also drive: flap_l, flap_r, trigger, barrel, charging_handle, cell, cell_latch, selector."
+  "notes": "View-model in camera space (camera at origin looking -Z, ~58 deg vertical FOV); one armature 'harrier_rig' with the gauntlet arms (art/_shared/fp_arms.py v3) + gun. Every clip starts and ends on the idle base pose (idle frame 0). Hold: right index INDEXED along the frame at idle (on the trigger only in fire), support hand on the handguard. fire: 0.30 s; the kick (~2.8 cm rearward + ~1.8 deg climb in the first two frames, vents snap open) is back within ~1 mm by 83 ms; the trigger finger stays on the trigger until 0.18 s and returns to the frame by 0.30 s: restart it on every shot at 12 shots/s (fade ~0.01 s) so the finger never leaves the trigger mid-burst; its 'glow' curve multiplies coil_glow (2.6x peak). ads_fire: 0.30 s aimed shot, a STRAIGHT-BACK kick (~1.2 cm, 0.35 deg, no roll/yaw) back on the base pose by 0.12 s; play it instead of fire while aimed. Holo sight (loop 4): open window (inner ~40 x 36 mm) with a thin frame, the emitter is a low wedge entirely below the window, no rear housing, no rail teeth behind the sight; the reticle quad 'sight_reticle' (material reticle_glow) sits at the window centre, so the ADS raise/shrink workaround is no longer needed. equip: both hands on the gun from ~0.05 s (start it 0.05 s in). idle and sprint loop seamlessly (sprint = one stride, 0.733 s = 44 frames; scale timeScale with run speed). reload events: mag_out (spent cell released and flying off-screen on bone 'cell_spent'), mag_in (heel slap seats the fresh cell), rack (charging handle back). Bones 'cell' and 'cell_spent' are hidden by scale (0.001) when not in use; every clip keys their scale. Emissive materials to drive: coil_glow (shroud coils, muzzle emitter and the heat-sink fins behind the rear-left louvres: heat), cell_glow (charge window: ammo), dash_glow on meshes 'dash_glow_0' (nearer the wrist) and 'dash_glow_1' on the back of the left hand (clone the material per mesh; one segment per dash charge). reticle_glow and sight_glass are alpha-blended. Sockets: socket_muzzle (+Y bone axis out of the muzzle), socket_eject (cell port, axis out of the port), socket_mag (on the cell). Rigid part bones the game may also drive: flap_l, flap_r, trigger, barrel, charging_handle, cell, cell_latch, selector. mantle (loop 12): support hand plants on the ledge at 0.10 s (event plant = the grab frame: the game starts the clip at 0.1 - 1/120 s on player.mantle and holds it on the controller clock, viewmodel.ts playMantle; the left arm is then shifted onto the grabbed edge and sinks with it), gun held one-handed low and canted, push_off 0.30, grab 0.555 = the hand back on the gun. Loop 13 (fp_arms v9 arms). mantle re-authored: the support hand HOOKS the lip at 0.10 s (knuckles up, fingertips clawed onto the top), stays on it until ~0.145 s (the camera holds there, then rises past the lip) and sinks with it, presses as a claw in the lower left with the forearm under it to ~0.30, the heel lifts and the fingers peel off 0.32-0.37, and it is back on the handguard at 0.555 (event 'grab'); the gun hand takes the gun down and OUT of the frame to the lower right by 0.20 s and brings it back from there 0.35-0.50 s (the game must not move the gun during the clip). Authored for VIEWMODEL.mantleClip as it is (palmIn 0.065, palmUp 0.004, palmSide -0.17): the game sets the plant palm ~1.6 cm lower than the clip does, which puts the clawed fingertips on the ledge top."
 }

@@ -1,0 +1,31 @@
+{
+  "name": "kick_leg",
+  "clips": [
+    {
+      "name": "kick",
+      "loop": false,
+      "duration": 0.42,
+      "events": [
+        {
+          "t": 0.1,
+          "name": "contact"
+        },
+        {
+          "t": 0.34,
+          "name": "recover"
+        }
+      ]
+    }
+  ],
+  "sockets": [
+    "socket_sole"
+  ],
+  "fps": 120,
+  "triangles": 16334,
+  "materials": {
+    "static": [
+      "kick_leg"
+    ]
+  },
+  "notes": "Melee kick leg (loop 12), view-model in camera space (camera at the origin looking -Z, 58 deg vertical FOV), one armature 'kick_rig': root > hip > thigh > shin > foot > toe, socket_sole on the foot (at the sole centre, +Y bone axis out of the sole). One skinned mesh, ONE material 'kick_leg' (baked base / ORM / normal / emissive; the cyan tell-tales on the knee hinge, greave and cuff are in the emissive map; loop 13: none on the boot. Send-back 1: the boot body is graphite with a dark sole and tread, the ceramic is armour on top (toe lames, narrower greave and cuisse plates, the knee cop between graphite lames)). Clip 'kick' (0.42 s, KICK.total; loop 13: one continuous drive, leg_clip.py KEYS_L13B): the knee leads in from the lower right, chamber 0.052 s, thrust, the sole on the target at the hit frame 0.10 s (event 'contact'; shin on a diagonal from the lower right, sole turned ~28 deg so its tread edge shows), driven on THROUGH it to 0.138 s (the hip slides forward, the knee stays bent, the toe tips forward), eased, retracted down and right, out of the frame by ~0.18 s, rest at 0.42 s (event 'recover' at 0.34 s). Drive it with Animator.setTime('kick', t); outside a kick park the holder (the clip's rest pose is below the frame but still drawn)."
+}
