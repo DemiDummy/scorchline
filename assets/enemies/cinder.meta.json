@@ -628,10 +628,10 @@
   "run": 8.0
  },
  "bounds": {
-  "radius": 0.601,
-  "height": 1.17,
-  "extent_radius": 0.986,
-  "blade_reach": 0.951
+  "radius": 0.572,
+  "height": 1.291,
+  "extent_radius": 0.946,
+  "blade_reach": 1.206
  },
  "materials": {
   "ceramic": "plates",
@@ -648,532 +648,529 @@
  "plates": [
   {
    "plate": 0,
-   "name": "dorsal_01",
-   "bone": "dorsal_01",
-   "big": true
-  },
-  {
-   "plate": 1,
-   "name": "dorsal_02",
-   "bone": "dorsal_02",
-   "big": true
-  },
-  {
-   "plate": 2,
-   "name": "dorsal_03",
-   "bone": "dorsal_03",
-   "big": true
-  },
-  {
-   "plate": 3,
-   "name": "dorsal_04",
-   "bone": "dorsal_04",
-   "big": true
-  },
-  {
-   "plate": 4,
-   "name": "dorsal_05",
-   "bone": "dorsal_05",
-   "big": true
-  },
-  {
-   "plate": 5,
-   "name": "dorsal_06",
-   "bone": "dorsal_06",
-   "big": true
-  },
-  {
-   "plate": 8,
    "name": "rib_1_l",
    "bone": "spine_02",
    "big": true
   },
   {
-   "plate": 9,
+   "plate": 1,
    "name": "rib_1_r",
    "bone": "spine_02",
    "big": true
   },
   {
-   "plate": 10,
+   "plate": 2,
    "name": "rib_2_l",
    "bone": "spine_02",
    "big": true
   },
   {
-   "plate": 11,
+   "plate": 3,
    "name": "rib_2_r",
    "bone": "spine_02",
    "big": true
   },
   {
-   "plate": 12,
+   "plate": 4,
    "name": "rib_3_l",
    "bone": "spine_03",
    "big": true
   },
   {
-   "plate": 13,
+   "plate": 5,
    "name": "rib_3_r",
    "bone": "spine_03",
    "big": true
   },
   {
-   "plate": 18,
+   "plate": 6,
    "name": "sternum_l",
    "bone": "spine_03",
    "big": true
   },
   {
-   "plate": 19,
+   "plate": 7,
    "name": "sternum_r",
    "bone": "spine_02",
    "big": true
   },
   {
-   "plate": 20,
+   "plate": 8,
    "name": "pectoral_l",
    "bone": "spine_03",
    "big": true
   },
   {
-   "plate": 21,
+   "plate": 9,
    "name": "pectoral_r",
    "bone": "spine_03",
    "big": true
   },
   {
-   "plate": 22,
+   "plate": 10,
    "name": "hip_l",
    "bone": "pelvis",
    "big": true
   },
   {
-   "plate": 23,
+   "plate": 11,
    "name": "hip_r",
    "bone": "pelvis",
    "big": true
   },
   {
-   "plate": 24,
-   "name": "neck_1",
-   "bone": "neck_01",
-   "big": false
-  },
-  {
-   "plate": 25,
-   "name": "neck_2",
-   "bone": "neck_02",
-   "big": false
-  },
-  {
-   "plate": 26,
+   "plate": 12,
    "name": "head_l",
    "bone": "head",
    "big": true
   },
   {
-   "plate": 27,
+   "plate": 13,
    "name": "horn_l",
    "bone": "head",
    "big": false
   },
   {
-   "plate": 28,
+   "plate": 14,
    "name": "head_r",
    "bone": "head",
    "big": true
   },
   {
-   "plate": 29,
+   "plate": 15,
    "name": "horn_r",
    "bone": "head",
    "big": false
   },
   {
-   "plate": 30,
+   "plate": 16,
    "name": "jaw",
    "bone": "head",
    "big": false
   },
   {
-   "plate": 31,
+   "plate": 17,
    "name": "tail_1",
    "bone": "tail_01",
    "big": false
   },
   {
-   "plate": 32,
+   "plate": 18,
    "name": "tail_2",
    "bone": "tail_01",
    "big": false
   },
   {
-   "plate": 33,
+   "plate": 19,
    "name": "tail_3",
    "bone": "tail_02",
    "big": false
   },
   {
-   "plate": 34,
+   "plate": 20,
    "name": "tail_4",
    "bone": "tail_02",
    "big": false
   },
   {
-   "plate": 35,
+   "plate": 21,
    "name": "tail_5",
    "bone": "tail_03",
    "big": false
   },
   {
-   "plate": 36,
+   "plate": 22,
    "name": "thigh_outer_l_1",
    "bone": "thigh_l",
    "big": true
   },
   {
-   "plate": 37,
+   "plate": 23,
    "name": "thigh_outer_l_2",
    "bone": "thigh_l",
    "big": false
   },
   {
-   "plate": 38,
+   "plate": 24,
    "name": "thigh_front_l_1",
    "bone": "thigh_l",
    "big": false
   },
   {
-   "plate": 39,
+   "plate": 25,
    "name": "thigh_inner_l_1",
    "bone": "thigh_l",
    "big": false
   },
   {
-   "plate": 40,
+   "plate": 26,
    "name": "knee_l_1",
    "bone": "shin_l",
    "big": false
   },
   {
-   "plate": 41,
+   "plate": 27,
    "name": "shin_lat_l_1",
    "bone": "shin_l",
    "big": true
   },
   {
-   "plate": 42,
+   "plate": 28,
    "name": "shin_lat_l_2",
    "bone": "shin_l",
    "big": false
   },
   {
-   "plate": 43,
+   "plate": 29,
    "name": "shin_med_l_1",
    "bone": "shin_l",
    "big": false
   },
   {
-   "plate": 44,
+   "plate": 30,
    "name": "spur_l",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 45,
+   "plate": 31,
    "name": "hock_out_l_1",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 46,
+   "plate": 32,
    "name": "hock_in_l_1",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 47,
+   "plate": 33,
    "name": "meta_l_1",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 48,
+   "plate": 34,
    "name": "sickle_l",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 49,
+   "plate": 35,
    "name": "dewclaw_l",
    "bone": "meta_l",
    "big": false
   },
   {
-   "plate": 50,
+   "plate": 36,
    "name": "toe_1_l_1",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 51,
+   "plate": 37,
    "name": "claw_1_l",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 52,
+   "plate": 38,
    "name": "toe_2_l_1",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 53,
+   "plate": 39,
    "name": "claw_2_l",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 54,
+   "plate": 40,
    "name": "toe_3_l_1",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 55,
+   "plate": 41,
    "name": "claw_3_l",
    "bone": "toe_l",
    "big": false
   },
   {
-   "plate": 56,
+   "plate": 42,
    "name": "pauldron_l_1",
    "bone": "upperarm_l",
    "big": true
   },
   {
-   "plate": 58,
+   "plate": 44,
    "name": "forearm_ven_l_1",
    "bone": "forearm_l",
    "big": false
   },
   {
-   "plate": 59,
+   "plate": 45,
    "name": "elbow_l",
    "bone": "forearm_l",
    "big": false
   },
   {
-   "plate": 60,
+   "plate": 46,
    "name": "forearm_lat_l_1",
    "bone": "forearm_l",
    "big": true
   },
   {
-   "plate": 61,
+   "plate": 47,
    "name": "forearm_lat_l_2",
    "bone": "forearm_l",
    "big": false
   },
   {
-   "plate": 62,
+   "plate": 48,
    "name": "forearm_med_l_1",
    "bone": "forearm_l",
    "big": false
   },
   {
-   "plate": 63,
+   "plate": 49,
    "name": "wrist_l",
    "bone": "wrist_l",
    "big": false
   },
   {
-   "plate": 64,
+   "plate": 50,
    "name": "blade_l",
    "bone": "blade_l",
    "big": true
   },
   {
-   "plate": 67,
+   "plate": 53,
    "name": "thigh_outer_r_1",
    "bone": "thigh_r",
    "big": true
   },
   {
-   "plate": 68,
+   "plate": 54,
    "name": "thigh_outer_r_2",
    "bone": "thigh_r",
    "big": false
   },
   {
-   "plate": 69,
+   "plate": 55,
    "name": "thigh_front_r_1",
    "bone": "thigh_r",
    "big": false
   },
   {
-   "plate": 70,
+   "plate": 56,
    "name": "thigh_inner_r_1",
    "bone": "thigh_r",
    "big": false
   },
   {
-   "plate": 71,
+   "plate": 57,
    "name": "knee_r_1",
    "bone": "shin_r",
    "big": false
   },
   {
-   "plate": 72,
+   "plate": 58,
    "name": "shin_lat_r_1",
    "bone": "shin_r",
    "big": true
   },
   {
-   "plate": 73,
+   "plate": 59,
    "name": "shin_lat_r_2",
    "bone": "shin_r",
    "big": false
   },
   {
-   "plate": 74,
+   "plate": 60,
    "name": "shin_med_r_1",
    "bone": "shin_r",
    "big": false
   },
   {
-   "plate": 75,
+   "plate": 61,
    "name": "spur_r",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 76,
+   "plate": 62,
    "name": "hock_out_r_1",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 77,
+   "plate": 63,
    "name": "hock_in_r_1",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 78,
+   "plate": 64,
    "name": "meta_r_1",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 79,
+   "plate": 65,
    "name": "sickle_r",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 80,
+   "plate": 66,
    "name": "dewclaw_r",
    "bone": "meta_r",
    "big": false
   },
   {
-   "plate": 81,
+   "plate": 67,
    "name": "toe_1_r_1",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 82,
+   "plate": 68,
    "name": "claw_1_r",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 83,
+   "plate": 69,
    "name": "toe_2_r_1",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 84,
+   "plate": 70,
    "name": "claw_2_r",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 85,
+   "plate": 71,
    "name": "toe_3_r_1",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 86,
+   "plate": 72,
    "name": "claw_3_r",
    "bone": "toe_r",
    "big": false
   },
   {
-   "plate": 87,
+   "plate": 73,
    "name": "pauldron_r_1",
    "bone": "upperarm_r",
    "big": true
   },
   {
-   "plate": 89,
+   "plate": 75,
    "name": "forearm_ven_r_1",
    "bone": "forearm_r",
    "big": false
   },
   {
-   "plate": 90,
+   "plate": 76,
    "name": "elbow_r",
    "bone": "forearm_r",
    "big": false
   },
   {
-   "plate": 91,
+   "plate": 77,
    "name": "forearm_lat_r_1",
    "bone": "forearm_r",
    "big": true
   },
   {
-   "plate": 92,
+   "plate": 78,
    "name": "forearm_lat_r_2",
    "bone": "forearm_r",
    "big": false
   },
   {
-   "plate": 93,
+   "plate": 79,
    "name": "forearm_med_r_1",
    "bone": "forearm_r",
    "big": false
   },
   {
-   "plate": 94,
+   "plate": 80,
    "name": "wrist_r",
    "bone": "wrist_r",
    "big": false
   },
   {
-   "plate": 95,
+   "plate": 81,
    "name": "blade_r",
    "bone": "blade_r",
    "big": true
   },
   {
-   "plate": 98,
+   "plate": 84,
    "name": "gorget_l",
    "bone": "neck_01",
    "big": true
   },
   {
-   "plate": 99,
+   "plate": 85,
    "name": "gorget_r",
    "bone": "neck_01",
    "big": true
+  },
+  {
+   "plate": 86,
+   "name": "cara_1",
+   "bone": "dorsal_01",
+   "big": true
+  },
+  {
+   "plate": 87,
+   "name": "cara_2",
+   "bone": "dorsal_02",
+   "big": true
+  },
+  {
+   "plate": 88,
+   "name": "cara_3",
+   "bone": "dorsal_03",
+   "big": true
+  },
+  {
+   "plate": 89,
+   "name": "cara_4",
+   "bone": "dorsal_04",
+   "big": true
+  },
+  {
+   "plate": 90,
+   "name": "cara_5",
+   "bone": "dorsal_05",
+   "big": true
+  },
+  {
+   "plate": 91,
+   "name": "cara_6",
+   "bone": "dorsal_06",
+   "big": true
   }
  ],
- "notes": "Faces +Z, origin between the feet. Idle stance (hunched): 1.17 m to the top of the back/fans; bounds.radius 0.60 m = body core (pelvis/spine/legs) for collision; head-to-tail extent (bounds.extent_radius) 0.99 m and blade tips (bounds.blade_reach) 0.95 m from the origin (culling / melee range). Units metres. All clips 60 fps, root bone static in every clip (all motion is on pelvis and below). run: in place, ground speed 8.0 m/s (feet planted at exactly 8 m/s during contact), 36-frame loop (0.600 s), footstep_l at 0.000 s, footstep_r at 0.300 s, both feet off the ground between contacts. idle: 3 s loop with stepped head darts and weight shifts; events flick (right blade) and scrape (claw); its frame 0 is the reference pose every one-shot starts and ends on (spawn ends on it, deaths start on it). leap: fully in place incl. height - the clip only crouches/extends/tucks; between 'launch' (0.330 s) and 'land' (0.700 s) the game should move the root along its ballistic arc so the root is back on the ground at 'land'; 'impact' (0.745 s) = both blades hit the ground in front. attack_a: right-blade arcing slash with a lunge step, telegraph 0.190 s, impact 0.267 s (the tip passes a chest-high point ~1.3 m in front), body returns to its spot (no root motion). attack_b: two-blade horizontal scissor from a wide overhead spread, telegraph 0.240 s, impact 0.365 s. hit: additive flinch authored as deltas on idle frame 0 - use THREE.AnimationUtils.makeClipAdditive(hit, 0); only spine/neck/head/arm/blade/fan/dorsal tracks move, pelvis/legs/tail tracks are constant (zero delta), so it layers over run or idle. stagger: vulnerable window 0.10-0.95 s (events vulnerable_start/_end), stumbles back and steps back to its spot (ends where it started). death_a: forward collapse, pelvis ends 1.15 m ahead of the origin lying prone; death_b: blown back, lands on its back and rolls onto its side, pelvis ends 1.62 m behind the origin. Deaths do not move the root; keep the corpse at the death position. Glow: every clip that changes heat carries a meta 'glow' curve per material (core_glow, blade_glow; k multiplies the authored emissive) - these are authoritative (spawn ignition, attack flares, stagger flicker, death gutter to 0). The events gutter_start/gutter_end (deaths) and ignite_start/ignite_full (spawn) remain as FX cues. Materials: ceramic (plates), sinew (under-structure), core_glow (core, seams, inner tubes, head slit) and blade_glow (heat edge). The *_glow emissive maps are greyscale HEAT MASKS for the kiln molten shader (luminance = heat); emissive strength 4.0 / 3.0 in KHR_materials_emissive_strength. Sockets: socket_core (chest core, weak point), socket_head, socket_attack_l/_r (blade tips). Debris: every ceramic plate is a separate loose island rigidly weighted to one bone; vertex attribute _plate (glTF _PLATE, three.js geometry.attributes._plate) holds the plate index listed in 'plates' (indices are regenerated on every model build: always read them from this file). Big plates (good debris) ride on: blade_l, blade_r, dorsal_01, dorsal_02, dorsal_03, dorsal_04, dorsal_05, dorsal_06, forearm_l, forearm_r, head, neck_01, pelvis, shin_l, shin_r, spine_02, spine_03, thigh_l, thigh_r, upperarm_l, upperarm_r. Event times per clip: spawn: ignite_start 0.080, claw_hit 0.300, shake 0.800, ignite_full 0.950; idle: flick 1.080, scrape 2.300; run: footstep_l 0.000, footstep_r 0.300; leap: launch 0.330, apex 0.500, land 0.700, impact 0.745; attack_a: telegraph 0.190, impact 0.267; attack_b: telegraph 0.240, impact 0.365; hit: hit 0.000; stagger: stagger 0.000, vulnerable_start 0.100, blade_scrape 0.400, vulnerable_end 0.950; death_a: death 0.100, gutter_start 0.400, ground_hit 0.420, twitch 1.190, gutter_end 1.400; death_b: death 0.000, gutter_start 0.350, ground_hit 0.370, ground_hit 0.530, twitch 1.040, gutter_end 1.220."
+ "notes": "Faces +Z, origin between the feet. Idle stance (hunched): 1.29 m to the top of the back/fans; bounds.radius 0.57 m = body core (pelvis/spine/legs) for collision; head-to-tail extent (bounds.extent_radius) 0.95 m and blade tips (bounds.blade_reach) 1.21 m from the origin (culling / melee range). Units metres. All clips 60 fps, root bone static in every clip (all motion is on pelvis and below). run: in place, ground speed 8.0 m/s (feet planted at exactly 8 m/s during contact), 36-frame loop (0.600 s), footstep_l at 0.000 s, footstep_r at 0.300 s, both feet off the ground between contacts. idle: 3 s loop with stepped head darts and weight shifts; events flick (right blade) and scrape (claw); its frame 0 is the reference pose every one-shot starts and ends on (spawn ends on it, deaths start on it). leap: fully in place incl. height - the clip only crouches/extends/tucks; between 'launch' (0.330 s) and 'land' (0.700 s) the game should move the root along its ballistic arc so the root is back on the ground at 'land'; 'impact' (0.745 s) = both blades hit the ground in front. attack_a: right-blade arcing slash with a lunge step, telegraph 0.190 s, impact 0.267 s (the tip passes a chest-high point ~1.3 m in front), body returns to its spot (no root motion). attack_b: two-blade horizontal scissor from a wide overhead spread, telegraph 0.240 s, impact 0.365 s. hit: additive flinch authored as deltas on idle frame 0 - use THREE.AnimationUtils.makeClipAdditive(hit, 0); only spine/neck/head/arm/blade/fan/dorsal tracks move, pelvis/legs/tail tracks are constant (zero delta), so it layers over run or idle. stagger: vulnerable window 0.10-0.95 s (events vulnerable_start/_end), stumbles back and steps back to its spot (ends where it started). death_a: forward collapse, pelvis ends 1.15 m ahead of the origin lying prone; death_b: blown back, lands on its back and rolls onto its side, pelvis ends 1.62 m behind the origin. Deaths do not move the root; keep the corpse at the death position. Glow: every clip that changes heat carries a meta 'glow' curve per material (core_glow, blade_glow; k multiplies the authored emissive) - these are authoritative (spawn ignition, attack flares, stagger flicker, death gutter to 0). The events gutter_start/gutter_end (deaths) and ignite_start/ignite_full (spawn) remain as FX cues. Materials: ceramic (plates), sinew (under-structure), core_glow (core, seams, inner tubes, head slit) and blade_glow (heat edge). The *_glow emissive maps are greyscale HEAT MASKS for the kiln molten shader (luminance = heat); emissive strength 4.0 / 3.0 in KHR_materials_emissive_strength. Weak point: the furnace port on the front of the torso under the carapace lip (meta.weak: a 0.13 m hit sphere on fan_l + root-space offset [-0.07, -0.006, 0.008], glTF axes). Sockets: socket_core (chest core: heat centre, kill flare, flinch), socket_head, socket_attack_l/_r (blade tips). Debris: every ceramic plate is a separate loose island rigidly weighted to one bone; vertex attribute _plate (glTF _PLATE, three.js geometry.attributes._plate) holds the plate index listed in 'plates' (indices are regenerated on every model build: always read them from this file). Big plates (good debris) ride on: blade_l, blade_r, dorsal_01, dorsal_02, dorsal_03, dorsal_04, dorsal_05, dorsal_06, forearm_l, forearm_r, head, neck_01, pelvis, shin_l, shin_r, spine_02, spine_03, thigh_l, thigh_r, upperarm_l, upperarm_r. Event times per clip: spawn: ignite_start 0.080, claw_hit 0.300, shake 0.800, ignite_full 0.950; idle: flick 1.080, scrape 2.300; run: footstep_l 0.000, footstep_r 0.300; leap: launch 0.330, apex 0.500, land 0.700, impact 0.745; attack_a: telegraph 0.190, impact 0.267; attack_b: telegraph 0.240, impact 0.365; hit: hit 0.000; stagger: stagger 0.000, vulnerable_start 0.100, blade_scrape 0.400, vulnerable_end 0.950; death_a: death 0.100, gutter_start 0.400, ground_hit 0.420, twitch 1.190, gutter_end 1.400; death_b: death 0.000, gutter_start 0.350, ground_hit 0.370, ground_hit 0.530, twitch 1.040, gutter_end 1.220.",
+ "weak": {
+  "bone": "fan_l",
+  "offset": [
+   -0.07,
+   -0.006,
+   0.008
+  ],
+  "radius": 0.13
+ }
 }
